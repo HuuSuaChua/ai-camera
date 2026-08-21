@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+requests
+opencv-contrib-python
+ultralytics
+numpy
+python-multipart
+websockets

@@ -1,0 +1,26 @@
+{
+  "camera_id": "LOCAL-01",
+  "camera_name": "Camera máy tính",
+  "camera_mode": "LOCAL",
+  "camera_online": true,
+  "persons": 1,
+  "objects": 0,
+  "fps": 1.68,
+  "fall_events": 0,
+  "updated_at": "2026-08-20T14:57:52.414189",
+  "people": [
+    {
+      "person_id": 1,
+      "name": "HữuAdmin",
+      "confidence": 0.899,
+      "bbox": [
+        199,
+        63,
+        1007,
+        714
+      ],
+      "status": "normal",
+      "fall_score": 0.25
+    }
+  ]
+}
